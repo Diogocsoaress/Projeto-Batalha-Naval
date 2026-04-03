@@ -1,0 +1,14 @@
+C:\Users\jogos\Dropbox\2º Semestre 24-25\Programação e Algoritmos\Batalha Naval\bin\Debug\net9.0\Batalha Naval.exe
+C:\Users\jogos\Dropbox\2º Semestre 24-25\Programação e Algoritmos\Batalha Naval\bin\Debug\net9.0\Batalha Naval.deps.json
+C:\Users\jogos\Dropbox\2º Semestre 24-25\Programação e Algoritmos\Batalha Naval\bin\Debug\net9.0\Batalha Naval.runtimeconfig.json
+C:\Users\jogos\Dropbox\2º Semestre 24-25\Programação e Algoritmos\Batalha Naval\bin\Debug\net9.0\Batalha Naval.dll
+C:\Users\jogos\Dropbox\2º Semestre 24-25\Programação e Algoritmos\Batalha Naval\bin\Debug\net9.0\Batalha Naval.pdb
+C:\Users\jogos\Dropbox\2º Semestre 24-25\Programação e Algoritmos\Batalha Naval\obj\Debug\net9.0\Batalha Naval.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jogos\Dropbox\2º Semestre 24-25\Programação e Algoritmos\Batalha Naval\obj\Debug\net9.0\Batalha Naval.AssemblyInfoInputs.cache
+C:\Users\jogos\Dropbox\2º Semestre 24-25\Programação e Algoritmos\Batalha Naval\obj\Debug\net9.0\Batalha Naval.AssemblyInfo.cs
+C:\Users\jogos\Dropbox\2º Semestre 24-25\Programação e Algoritmos\Batalha Naval\obj\Debug\net9.0\Batalha Naval.csproj.CoreCompileInputs.cache
+C:\Users\jogos\Dropbox\2º Semestre 24-25\Programação e Algoritmos\Batalha Naval\obj\Debug\net9.0\Batalha Naval.dll
+C:\Users\jogos\Dropbox\2º Semestre 24-25\Programação e Algoritmos\Batalha Naval\obj\Debug\net9.0\refint\Batalha Naval.dll
+C:\Users\jogos\Dropbox\2º Semestre 24-25\Programação e Algoritmos\Batalha Naval\obj\Debug\net9.0\Batalha Naval.pdb
+C:\Users\jogos\Dropbox\2º Semestre 24-25\Programação e Algoritmos\Batalha Naval\obj\Debug\net9.0\Batalha Naval.genruntimeconfig.cache
+C:\Users\jogos\Dropbox\2º Semestre 24-25\Programação e Algoritmos\Batalha Naval\obj\Debug\net9.0\ref\Batalha Naval.dll
